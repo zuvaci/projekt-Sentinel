@@ -1,10 +1,10 @@
 # Sentinel
 
-Sentinel je aplikácia pre Windows, ktorá zobrazuje využitie procesora, pamäte, diskov a spustené procesy.
+Sentinel je aplikácia pre Windows, ktorá zatiaľ len zobrazuje využitie procesora, pamäte, diskov a spustené procesy.
 
 ## Spustenie
 
-V PowerShelli v priečinku projektu spustite:
+Otvorte PowerShell v priečinku projektu a spustite:
 
 ```powershell
 py -m venv .venv
@@ -26,6 +26,23 @@ Ak aktivácia prostredia nefunguje, použite priamo jeho Python:
 - Čítanie a zápis na disk v MB/s.
 - Zoznam procesov s ich PID, CPU, pamäťou a diskovou aktivitou.
 - Zoradenie procesov kliknutím na názov stĺpca.
-- Obnovenie systémových údajov každú sekundu.
+- Obnovenie systémových údajov každú cca sekundu.
 
 Niektoré procesy Windows nemusia byť dostupné na čítanie. Upozornenia a história udalostí zatiaľ nie sú zapnuté.
+
+## Stav projektu
+
+### Hotové
+
+- [x] Zobrazenie využitia procesora a pamäte.
+- [x] Zobrazenie aktivity diskov.
+- [x] Zoznam spustených procesov a ich údajov.
+- [x] Zoradenie procesov podľa stĺpcov.
+- [x] Pravidelné obnovovanie údajov.
+
+### Plán dokončenia
+
+- [ ] Zaznamenávať spustenie a ukončenie procesov.
+- [ ] Zobrazovať bezpečnostné upozornenia.
+- [ ] Ukladať históriu udalostí do SQLite.
+- [ ] Overiť aplikáciu na Windows a upraviť prípadné chyby.
